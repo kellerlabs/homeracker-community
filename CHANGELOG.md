@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.33](https://github.com/kellerlabs/homeracker-community/compare/homeracker-community-v0.5.32...homeracker-community-v0.5.33) (2026-12-05)
+
+
+### 📦 Dependencies
+
+* update belfryscad/bosl2 digest to 8158a70 ([#276](https://github.com/kellerlabs/homeracker-community/issues/276)) ([8a6ec97](https://github.com/kellerlabs/homeracker-community/commit/8a6ec973db87c1c692dc64591b7127999472c493))
+* update dependency kellerlabs/homeracker to homeracker-v3.22.0 ([#277](https://github.com/kellerlabs/homeracker-community/issues/277)) ([bf80c5a](https://github.com/kellerlabs/homeracker-community/commit/bf80c5a8d63c7c2e06385648deeb86667daead10))
+
 ## [0.5.32](https://github.com/kellerlabs/homeracker-community/compare/homeracker-community-v0.5.31...homeracker-community-v0.5.32) (2026-11-29)
 
 
