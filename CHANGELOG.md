@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.5.34](https://github.com/kellerlabs/homeracker-community/compare/homeracker-community-v0.5.33...homeracker-community-v0.5.34) (2026-12-12)
+
+
+### 📦 Dependencies
+
+* update dependency kellerlabs/homeracker to homeracker-v3.25.0 ([#283](https://github.com/kellerlabs/homeracker-community/issues/283)) ([b8579ff](https://github.com/kellerlabs/homeracker-community/commit/b8579ffd0ddf91ff29684e0a32dd545bc0449d04))
+* update pre-commit hook renovatebot/pre-commit-hooks to v45.28.5 ([#281](https://github.com/kellerlabs/homeracker-community/issues/281)) ([425a6ab](https://github.com/kellerlabs/homeracker-community/commit/425a6ab91b52636f7d336ac20f53e776cd24624d))
+* update pre-commit hook renovatebot/pre-commit-hooks to v45.30.3 ([#284](https://github.com/kellerlabs/homeracker-community/issues/284)) ([25f427f](https://github.com/kellerlabs/homeracker-community/commit/25f427fc35f0a6c10c1a2fb6c4226e978ab97ac6))
+
 ## [0.5.33](https://github.com/kellerlabs/homeracker-community/compare/homeracker-community-v0.5.32...homeracker-community-v0.5.33) (2026-12-06)
 
 
